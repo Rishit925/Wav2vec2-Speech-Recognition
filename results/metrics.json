@@ -1,0 +1,5 @@
+{
+    "num_samples": 20,
+    "word_error_rate": 0.0272,
+    "character_error_rate": 0.0079
+}
